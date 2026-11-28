@@ -1,0 +1,43 @@
+name: Update publications
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # Mondays 09:00 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Write and commit even if citations/publication count are unchanged"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-publications
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Crawl Google Scholar
+        run: python scripts/scholar_crawl.py --only-if-changed ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/publications.json; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/publications.json
+          git commit -m "Update publications from Google Scholar"
+          git push

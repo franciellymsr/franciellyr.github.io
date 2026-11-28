@@ -1,0 +1,232 @@
+{
+  "updated": "2026-11-28T17:07:23Z",
+  "metrics": {
+    "citations": {
+      "all": 66,
+      "since": 63
+    },
+    "h_index": {
+      "all": 4,
+      "since": 4
+    },
+    "i10_index": {
+      "all": 2,
+      "since": 2
+    },
+    "since_year": 2021
+  },
+  "publications": [
+    {
+      "id": "tvgoK10AAAAJ:ufrVoPGSRksC",
+      "title": "Re-evaluating virtual reality manipulation techniques for precise alignment of complex 3d objects",
+      "authors": [
+        "C Connor",
+        "A Giovannelli",
+        "L Pavanatto",
+        "F Rodrigues",
+        "H Miao",
+        "V Chheang",
+        "..."
+      ],
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
+      "year": 2026,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:ufrVoPGSRksC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:UebtZRa9Y70C",
+      "title": "Understanding 3D Mid-Air Spatial Manipulation in Immersive Environments: A Taxonomy and Visual Representation",
+      "authors": [
+        "F Rodrigues",
+        "R Yu",
+        "DA Bowman"
+      ],
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:UebtZRa9Y70C",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:_FxGoFyzp5QC",
+      "title": "From Slides to Space: Interactive Scale Navigation for XR Presentations",
+      "authors": [
+        "M Gallagher",
+        "M Szczesniak",
+        "F Rodrigues",
+        "N Kumar",
+        "J Walker",
+        "..."
+      ],
+      "venue": "2026 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and …",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:_FxGoFyzp5QC",
+      "source": "scholar"
+    },
+    {
+      "id": "",
+      "title": "CalmAR: Principles for Calm and Intelligent Everyday AR Experiences",
+      "authors": [
+        "Francielly Rodrigues",
+        "Meaghan Dee",
+        "Todd Ogle",
+        "Mason Szczesniak",
+        "Leo Robbins",
+        "Doug A Bowman"
+      ],
+      "venue": "Proceedings of the 2026 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)",
+      "year": 2026,
+      "citations": 0,
+      "url": "",
+      "source": "manual"
+    },
+    {
+      "id": "tvgoK10AAAAJ:W7OEmFMy1HYC",
+      "title": "The Alchemist: A Gesture-Based 3D User Interface for Engaging Arithmetic Calculations",
+      "authors": [
+        "L Lane",
+        "A Giovannelli",
+        "I Tahmid",
+        "F Rodrigues",
+        "C Ilo",
+        "D Hsu",
+        "C Lougiakis",
+        "..."
+      ],
+      "venue": "2024 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and …",
+      "year": 2024,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:W7OEmFMy1HYC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:YsMSGLbcyi4C",
+      "title": "Advancing 3D manipulation in virtual reality: design and evaluation of high-precision techniques and a comprehensive taxonomy",
+      "authors": [
+        "F Rodrigues"
+      ],
+      "venue": "Laboratório Nacional de Computação Científica",
+      "year": 2024,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:YsMSGLbcyi4C",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:zYLM7Y9cAGgC",
+      "title": "Gestures vs. emojis: Comparing non-verbal reaction visualizations for immersive collaboration",
+      "authors": [
+        "A Giovannelli",
+        "J Thomas",
+        "L Lane",
+        "F Rodrigues",
+        "DA Bowman"
+      ],
+      "venue": "IEEE Transactions on Visualization and Computer Graphics 29 (11), 4772-4781",
+      "year": 2023,
+      "citations": 23,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:zYLM7Y9cAGgC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:Tyk-4Ss8FVUC",
+      "title": "Amp-it and wisdom: Improving 3d manipulation for high-precision tasks in virtual reality",
+      "authors": [
+        "F Rodrigues",
+        "A Giovannelli",
+        "L Pavanatto",
+        "H Miao",
+        "JC de Oliveira",
+        "..."
+      ],
+      "venue": "2023 IEEE international symposium on mixed and augmented reality (ISMAR …",
+      "year": 2023,
+      "citations": 21,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:Tyk-4Ss8FVUC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:Y0pCki6q_DkC",
+      "title": "Colt: Enhancing collaborative literature review tasks with synchronous and asynchronous awareness across the reality-virtuality continuum",
+      "authors": [
+        "IA Tahmid",
+        "F Rodrigues",
+        "A Giovannelli",
+        "L Lisle",
+        "J Thomas",
+        "DA Bowman"
+      ],
+      "venue": "2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct …",
+      "year": 2023,
+      "citations": 8,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:Y0pCki6q_DkC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:IjCSPb-OGe4C",
+      "title": "CLUE HOG: An Immersive Competitive Lock-Unlock Experience using Hook On Go-Go Technique for Authentication in the Metaverse",
+      "authors": [
+        "A Giovannelli",
+        "F Rodrigues",
+        "S Davari",
+        "IA Tahmid",
+        "L Lane",
+        "C Connor",
+        "..."
+      ],
+      "venue": "2023 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and …",
+      "year": 2023,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:IjCSPb-OGe4C",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:2osOgNQ5qMEC",
+      "title": "A virtual reality environment using concepts of serious games and gamification for the treatment of eating disorders",
+      "authors": [
+        "F Rodrigues",
+        "P Wilbert",
+        "JCT da Silva",
+        "JC de Oliveira"
+      ],
+      "venue": "Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS), 141-151",
+      "year": 2019,
+      "citations": 8,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:2osOgNQ5qMEC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:UeHWp8X0CEIC",
+      "title": "An overview of brazilian researches in the computer science field in last years",
+      "authors": [
+        "L Peres",
+        "P Cecilio",
+        "F Rodrigues",
+        "N Silva",
+        "L Rocha"
+      ],
+      "venue": "Symposium on Knowledge Discovery, Mining and Learning (KDMiLe), 9-16",
+      "year": 2019,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:UeHWp8X0CEIC",
+      "source": "scholar"
+    },
+    {
+      "id": "tvgoK10AAAAJ:qjMakFHDy7sC",
+      "title": "Análise de Mobilidade Urbana em Diferentes Estratos Sociais a partir de uma Rede de Telefonia Móvel",
+      "authors": [
+        "F Rodrigues",
+        "CR Xavier",
+        "AG Evsukoff",
+        "A Ziviani",
+        "VF Vieira"
+      ],
+      "venue": "Workshop de computaçao urbana (COURB)",
+      "year": 2018,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:qjMakFHDy7sC",
+      "source": "scholar"
+    }
+  ]
+}

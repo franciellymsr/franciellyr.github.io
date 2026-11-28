@@ -210,8 +210,9 @@ Copyright <script>document.write(new Date().getFullYear());</script> Francielly 
 						</div>
 					</div>
 					<div class="row">
-						<div class="col-md-12 animate-box">
-							
+						<!-- Filled from data/publications.json by js/publications.js; entries below are the fallback -->
+						<div class="col-md-12 animate-box" id="publications-list">
+
 							<!-- [J.3] -->
 							<div class="publication">
 								<div class="publication-container">
@@ -565,6 +566,9 @@ Copyright <script>document.write(new Date().getFullYear());</script> Francielly 
 	
 	<!-- MAIN JS -->
 	<script src="js/main.js"></script>
+	<!-- Publications from Google Scholar (data/publications.json) -->
+	<script src="js/publications.js"></script>
+	<script>renderPublications('#publications-list', 'data/publications.json');</script>
 
 	</body>
 </html>
