@@ -1,69 +1,68 @@
 {
-  "updated": "2026-11-28T17:07:23Z",
+  "updated": "2026-11-28T18:24:38Z",
   "metrics": {
     "citations": {
-      "all": 66,
-      "since": 63
+      "all": 58
     },
     "h_index": {
-      "all": 4,
-      "since": 4
+      "all": 4
     },
     "i10_index": {
-      "all": 2,
-      "since": 2
-    },
-    "since_year": 2021
+      "all": 2
+    }
   },
   "publications": [
     {
-      "id": "tvgoK10AAAAJ:ufrVoPGSRksC",
-      "title": "Re-evaluating virtual reality manipulation techniques for precise alignment of complex 3d objects",
+      "id": "https://openalex.org/W7147003949",
+      "title": "Re-Evaluating Virtual Reality Manipulation Techniques for Precise Alignment of Complex 3D Objects",
       "authors": [
-        "C Connor",
-        "A Giovannelli",
-        "L Pavanatto",
-        "F Rodrigues",
-        "H Miao",
-        "V Chheang",
-        "..."
+        "Cherelle Connor",
+        "Alexander Giovannelli",
+        "Leonardo Pavanatto",
+        "Francielly Rodrigues",
+        "Haichao Miao",
+        "Vuthea Chheang",
+        "Brian Giera",
+        "Peer‐Timo Bremer",
+        "Doug A. Bowman"
       ],
       "venue": "IEEE Transactions on Visualization and Computer Graphics",
       "year": 2026,
-      "citations": 2,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:ufrVoPGSRksC",
-      "source": "scholar"
+      "citations": 1,
+      "url": "https://doi.org/10.1109/tvcg.2026.3679131",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:UebtZRa9Y70C",
-      "title": "Understanding 3D Mid-Air Spatial Manipulation in Immersive Environments: A Taxonomy and Visual Representation",
-      "authors": [
-        "F Rodrigues",
-        "R Yu",
-        "DA Bowman"
-      ],
-      "venue": "IEEE Transactions on Visualization and Computer Graphics",
-      "year": 2026,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:UebtZRa9Y70C",
-      "source": "scholar"
-    },
-    {
-      "id": "tvgoK10AAAAJ:_FxGoFyzp5QC",
+      "id": "https://openalex.org/W7160446398",
       "title": "From Slides to Space: Interactive Scale Navigation for XR Presentations",
       "authors": [
-        "M Gallagher",
-        "M Szczesniak",
-        "F Rodrigues",
-        "N Kumar",
-        "J Walker",
-        "..."
+        "Matthew Gallagher",
+        "Mason Szczesniak",
+        "Francielly Rodrigues",
+        "Nakul Kumar",
+        "Jasmine Walker",
+        "Hamid Tarashiyoun",
+        "Doug A. Bowman"
       ],
-      "venue": "2026 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and …",
+      "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
       "year": 2026,
       "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:_FxGoFyzp5QC",
-      "source": "scholar"
+      "url": "https://doi.org/10.1109/vrw70859.2026.00345",
+      "source": "openalex"
+    },
+    {
+      "id": "https://openalex.org/W7212142794",
+      "title": "Understanding 3D Mid-Air Spatial Manipulation in Immersive Environments: A Taxonomy and Visual Representation",
+      "authors": [
+        "Francielly Rodrigues",
+        "Run Yu",
+        "Doug A. Bowman"
+      ],
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.1109/tvcg.2026.3732921",
+      "source": "openalex"
     },
     {
       "id": "",
@@ -83,150 +82,167 @@
       "source": "manual"
     },
     {
-      "id": "tvgoK10AAAAJ:W7OEmFMy1HYC",
+      "id": "https://openalex.org/W4399126648",
       "title": "The Alchemist: A Gesture-Based 3D User Interface for Engaging Arithmetic Calculations",
       "authors": [
-        "L Lane",
-        "A Giovannelli",
-        "I Tahmid",
-        "F Rodrigues",
-        "C Ilo",
-        "D Hsu",
-        "C Lougiakis",
-        "..."
+        "Logan Lane",
+        "Alexander Giovannelli",
+        "Ibrahim Asadullah Tahmid",
+        "Francielly Rodrigues",
+        "Cory Ilo",
+        "Darren Hsu",
+        "Christos Lougiakis",
+        "Shakiba Davari",
+        "Doug A. Bowman"
       ],
-      "venue": "2024 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and …",
+      "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
       "year": 2024,
       "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:W7OEmFMy1HYC",
-      "source": "scholar"
+      "url": "https://doi.org/10.1109/vrw62533.2024.00347",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:YsMSGLbcyi4C",
+      "id": "https://openalex.org/W7119461374",
+      "title": "Avançando na manipulação 3D em realidade virtual: projeto e avaliação de técnicas de alta precisão e uma taxonomia abrangente",
+      "authors": [
+        "Francielly Rodrigues"
+      ],
+      "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+      "year": 2024,
+      "citations": 0,
+      "url": "https://openalex.org/W7119461374",
+      "source": "openalex",
+      "hidden": true
+    },
+    {
+      "id": "",
       "title": "Advancing 3D manipulation in virtual reality: design and evaluation of high-precision techniques and a comprehensive taxonomy",
       "authors": [
-        "F Rodrigues"
+        "Francielly Rodrigues"
       ],
       "venue": "Laboratório Nacional de Computação Científica",
       "year": 2024,
       "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:YsMSGLbcyi4C",
-      "source": "scholar"
+      "url": "",
+      "source": "manual"
     },
     {
-      "id": "tvgoK10AAAAJ:zYLM7Y9cAGgC",
-      "title": "Gestures vs. emojis: Comparing non-verbal reaction visualizations for immersive collaboration",
+      "id": "https://openalex.org/W4389296452",
+      "title": "AMP-IT and WISDOM: Improving 3D Manipulation for High-Precision Tasks in Virtual Reality",
       "authors": [
-        "A Giovannelli",
-        "J Thomas",
-        "L Lane",
-        "F Rodrigues",
-        "DA Bowman"
+        "Francielly Rodrigues",
+        "Alexander Giovannelli",
+        "Leonardo Pavanatto",
+        "Haichao Miao",
+        "Jauvane Cavalcante De Oliveira",
+        "Doug A. Bowman"
       ],
-      "venue": "IEEE Transactions on Visualization and Computer Graphics 29 (11), 4772-4781",
-      "year": 2023,
-      "citations": 23,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:zYLM7Y9cAGgC",
-      "source": "scholar"
-    },
-    {
-      "id": "tvgoK10AAAAJ:Tyk-4Ss8FVUC",
-      "title": "Amp-it and wisdom: Improving 3d manipulation for high-precision tasks in virtual reality",
-      "authors": [
-        "F Rodrigues",
-        "A Giovannelli",
-        "L Pavanatto",
-        "H Miao",
-        "JC de Oliveira",
-        "..."
-      ],
-      "venue": "2023 IEEE international symposium on mixed and augmented reality (ISMAR …",
+      "venue": "Proceedings - International Symposium on Mixed and Augmented Reality, ISMAR",
       "year": 2023,
       "citations": 21,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:Tyk-4Ss8FVUC",
-      "source": "scholar"
+      "url": "https://doi.org/10.1109/ismar59233.2023.00045",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:Y0pCki6q_DkC",
-      "title": "Colt: Enhancing collaborative literature review tasks with synchronous and asynchronous awareness across the reality-virtuality continuum",
+      "id": "https://openalex.org/W4387250672",
+      "title": "Gestures vs. Emojis: Comparing Non-Verbal Reaction Visualizations for Immersive Collaboration",
       "authors": [
-        "IA Tahmid",
-        "F Rodrigues",
-        "A Giovannelli",
-        "L Lisle",
-        "J Thomas",
-        "DA Bowman"
+        "Alexander Giovannelli",
+        "Jerald Thomas",
+        "Logan Lane",
+        "Francielly Rodrigues",
+        "Doug A. Bowman"
       ],
-      "venue": "2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct …",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
       "year": 2023,
-      "citations": 8,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:Y0pCki6q_DkC",
-      "source": "scholar"
+      "citations": 17,
+      "url": "https://doi.org/10.1109/tvcg.2023.3320254",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:IjCSPb-OGe4C",
+      "id": "https://openalex.org/W4389296478",
+      "title": "CoLT: Enhancing Collaborative Literature Review Tasks with Synchronous and Asynchronous Awareness Across the Reality-Virtuality Continuum",
+      "authors": [
+        "Ibrahim Asadullah Tahmid",
+        "Francielly Rodrigues",
+        "Alexander Giovannelli",
+        "Lee Lisle",
+        "Jerald Thomas",
+        "Doug A. Bowman"
+      ],
+      "venue": "IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)",
+      "year": 2023,
+      "citations": 7,
+      "url": "https://doi.org/10.1109/ismar-adjunct60411.2023.00183",
+      "source": "openalex"
+    },
+    {
+      "id": "https://openalex.org/W4367662620",
       "title": "CLUE HOG: An Immersive Competitive Lock-Unlock Experience using Hook On Go-Go Technique for Authentication in the Metaverse",
       "authors": [
-        "A Giovannelli",
-        "F Rodrigues",
-        "S Davari",
-        "IA Tahmid",
-        "L Lane",
-        "C Connor",
-        "..."
+        "Alexander Giovannelli",
+        "Francielly Rodrigues",
+        "Shakiba Davari",
+        "Ibrahim Asadullah Tahmid",
+        "Logan Lane",
+        "Cherelle Connor",
+        "Kylie Davidson",
+        "G. Nikki Ramirez",
+        "Brendan David-John",
+        "Doug A. Bowman"
       ],
-      "venue": "2023 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and …",
+      "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
       "year": 2023,
       "citations": 2,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:IjCSPb-OGe4C",
-      "source": "scholar"
+      "url": "https://doi.org/10.1109/vrw58643.2023.00315",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:2osOgNQ5qMEC",
-      "title": "A virtual reality environment using concepts of serious games and gamification for the treatment of eating disorders",
+      "id": "https://openalex.org/W2967505878",
+      "title": "A Virtual Reality Environment Using Concepts of Serious Games and Gamification for the Treatment of Eating Disorders",
       "authors": [
-        "F Rodrigues",
-        "P Wilbert",
-        "JCT da Silva",
-        "JC de Oliveira"
+        "Francielly Rodrigues",
+        "Priscila Wilbert",
+        "José Carlos Tavares da Silva",
+        "Jauvane Cavalcante De Oliveira"
       ],
-      "venue": "Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS), 141-151",
+      "venue": "",
       "year": 2019,
       "citations": 8,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:2osOgNQ5qMEC",
-      "source": "scholar"
+      "url": "https://doi.org/10.5753/sbcas.2019.6249",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:UeHWp8X0CEIC",
-      "title": "An overview of brazilian researches in the computer science field in last years",
+      "id": "https://openalex.org/W2990833597",
+      "title": "An overview of Brazilian researches in the Computer Science field in last years",
       "authors": [
-        "L Peres",
-        "P Cecilio",
-        "F Rodrigues",
-        "N Silva",
-        "L Rocha"
+        "Leandro Peres",
+        "Pablo Cecílio",
+        "Francielly Rodrigues",
+        "Nícollas Silva",
+        "Leonardo Rocha"
       ],
-      "venue": "Symposium on Knowledge Discovery, Mining and Learning (KDMiLe), 9-16",
+      "venue": "",
       "year": 2019,
       "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:UeHWp8X0CEIC",
-      "source": "scholar"
+      "url": "https://doi.org/10.5753/kdmile.2019.8783",
+      "source": "openalex"
     },
     {
-      "id": "tvgoK10AAAAJ:qjMakFHDy7sC",
+      "id": "https://openalex.org/W7234686522",
       "title": "Análise de Mobilidade Urbana em Diferentes Estratos Sociais a partir de uma Rede de Telefonia Móvel",
       "authors": [
-        "F Rodrigues",
-        "CR Xavier",
-        "AG Evsukoff",
-        "A Ziviani",
-        "VF Vieira"
+        "Francielly Rodrigues",
+        "Carolina Ribeiro Xavier",
+        "Alexandre G. Evsukoff",
+        "Artur Ziviani",
+        "Vinicius da F. Vieira"
       ],
-      "venue": "Workshop de computaçao urbana (COURB)",
+      "venue": "Anais do Workshop de Computação Urbana (CoUrb)",
       "year": 2018,
       "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tvgoK10AAAAJ&citation_for_view=tvgoK10AAAAJ:qjMakFHDy7sC",
-      "source": "scholar"
+      "url": "https://openalex.org/W7234686522",
+      "source": "openalex"
     }
   ]
 }

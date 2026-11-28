@@ -1,9 +1,29 @@
 [
   {
     "title": "CalmAR: Principles for Calm and Intelligent Everyday AR Experiences",
-    "authors": ["Francielly Rodrigues", "Meaghan Dee", "Todd Ogle", "Mason Szczesniak", "Leo Robbins", "Doug A Bowman"],
+    "authors": [
+      "Francielly Rodrigues",
+      "Meaghan Dee",
+      "Todd Ogle",
+      "Mason Szczesniak",
+      "Leo Robbins",
+      "Doug A Bowman"
+    ],
     "venue": "Proceedings of the 2026 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)",
     "year": 2026,
+    "citations": 0
+  },
+  {
+    "title": "Avançando na manipulação 3D em realidade virtual: projeto e avaliação de técnicas de alta precisão e uma taxonomia abrangente",
+    "hidden": true
+  },
+  {
+    "title": "Advancing 3D manipulation in virtual reality: design and evaluation of high-precision techniques and a comprehensive taxonomy",
+    "authors": [
+      "Francielly Rodrigues"
+    ],
+    "venue": "Laboratório Nacional de Computação Científica",
+    "year": 2024,
     "citations": 0
   }
 ]

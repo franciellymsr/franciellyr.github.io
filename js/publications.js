@@ -88,7 +88,7 @@
 				return res.json();
 			})
 			.then(function (data) {
-				var pubs = data.publications || [];
+				var pubs = (data.publications || []).filter(function (pub) { return !pub.hidden; });
 				if (!pubs.length) return; // keep the static fallback
 				var frag = document.createDocumentFragment();
 				pubs.forEach(function (pub) { frag.appendChild(buildPublication(pub)); });

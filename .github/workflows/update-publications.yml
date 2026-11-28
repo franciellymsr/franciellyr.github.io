@@ -27,8 +27,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Crawl Google Scholar
-        run: python scripts/scholar_crawl.py --only-if-changed ${{ inputs.force && '--force' || '' }}
+      - name: Fetch publications from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/fetch_publications.py --only-if-changed ${{ inputs.force && '--force' || '' }}
 
       - name: Commit if changed
         run: |
@@ -39,5 +41,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add data/publications.json
-          git commit -m "Update publications from Google Scholar"
+          git commit -m "Update publications from OpenAlex"
           git push
